@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Consults Platform Professional Services | Accounting, Tax, Audit & Excel Templates</title>
+<meta name="description" content="Consults Platform Professional Services (CPS) — Bookkeeping, Tax Compliance (VAT, WHT, PAYE), Statutory Audits, Inventory, Annual Tax & custom Excel/Google Sheet Templates. Based in Abuja, Nigeria." />
+<style>
+  /* ===== BRAND COLORS (from CPS logo) ===== */
+  :root{
+    --orange:#E85D14;        /* primary orange from C */
+    --orange-2:#ff7a2a;
+    --orange-soft:#fff3ec;
+    --green:#1AB148;         /* primary green from P, S */
+    --green-2:#22c958;
+    --green-soft:#eafbf0;
+    --ink:#1a1a1a;
+    --grey:#5b5b5b;
+    --light:#f7f8fa;
+    --line:#e5e7eb;
+    --white:#ffffff;
+    --black:#0c0c0c;
+    --shadow:0 10px 30px rgba(0,0,0,.08);
+    --shadow-strong:0 18px 45px rgba(0,0,0,.14);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:'Segoe UI',Roboto,Arial,sans-serif;
+    color:var(--ink);background:var(--white);line-height:1.6;
+  }
+  h1,h2,h3,h4{font-family:Georgia,'Times New Roman',serif;color:var(--black);margin:0 0 .5em}
+  h1{font-size:2.6rem;line-height:1.15}
+  h2{font-size:2rem;margin-bottom:.6em;position:relative;padding-bottom:.35em}
+  h2::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:80px;
+    background:linear-gradient(90deg,var(--orange) 0%,var(--orange) 50%,var(--green) 50%,var(--green) 100%);
+    border-radius:2px;
+  }
+  h3{font-size:1.2rem}
+  p{margin:.5em 0}
+  a{color:var(--green);text-decoration:none}
+  a:hover{color:var(--orange)}
+  .container{max-width:1180px;margin:0 auto;padding:0 22px}
+  .text-center{text-align:center}
+  .btn{
+    display:inline-block;padding:13px 24px;border-radius:8px;
+    background:var(--orange);color:var(--white);font-weight:700;
+    border:none;cursor:pointer;transition:.2s;text-decoration:none;font-size:.95rem;
+    box-shadow:0 6px 14px rgba(232,93,20,.3);
+  }
+  .btn:hover{background:var(--orange-2);transform:translateY(-1px);color:var(--white)}
+  .btn-green{background:var(--green);box-shadow:0 6px 14px rgba(26,177,72,.3)}
+  .btn-green:hover{background:var(--green-2)}
+  .btn-outline{background:transparent;color:var(--white);border:2px solid var(--white);box-shadow:none}
+  .btn-outline:hover{background:var(--white);color:var(--orange)}
+  .btn-dark{background:var(--black);color:var(--white);box-shadow:none}
+  .btn-dark:hover{background:#222;color:var(--white)}
+
+  /* ===== LOGO (SVG inline, scalable) ===== */
+  .cps-logo{display:flex;align-items:center;gap:12px}
+  .cps-logo svg{height:46px;width:auto;flex-shrink:0;filter:drop-shadow(0 3px 5px rgba(0,0,0,.18))}
+  .cps-logo .word{display:flex;flex-direction:column;line-height:1.05}
+  .cps-logo .word .top{font-family:'Arial Black','Helvetica',sans-serif;font-size:1.05rem;font-weight:900;color:var(--orange);letter-spacing:.5px}
+  .cps-logo .word .sub{font-family:Georgia,serif;font-size:.78rem;color:var(--green);font-weight:700;letter-spacing:1px}
+
+  /* ===== HEADER ===== */
+  header{
+    background:var(--white);position:sticky;top:0;z-index:50;
+    box-shadow:0 4px 14px rgba(0,0,0,.06);border-bottom:3px solid var(--orange);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:18px}
+  nav ul{display:flex;list-style:none;gap:20px;margin:0;padding:0;flex-wrap:wrap;align-items:center}
+  nav a{color:var(--ink);font-weight:600;font-size:.94rem}
+  nav a:hover{color:var(--orange)}
+  .nav-cta{background:var(--green);color:var(--white) !important;padding:8px 14px;border-radius:6px;font-size:.88rem}
+  .nav-cta:hover{background:var(--green-2);color:var(--white) !important}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+  @media(max-width:920px){
+    .menu-toggle{display:block}
+    nav ul{display:none;flex-direction:column;width:100%;background:var(--light);padding:14px;border-radius:10px;margin-top:10px;align-items:flex-start}
+    nav.open ul{display:flex}
+    .nav{flex-wrap:wrap}
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    background:
+      radial-gradient(circle at 0% 0%, rgba(26,177,72,.12), transparent 50%),
+      radial-gradient(circle at 100% 100%, rgba(232,93,20,.12), transparent 50%),
+      var(--white);
+    padding:80px 0 90px;position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;align-items:center}
+  @media(max-width:880px){.hero-grid{grid-template-columns:1fr}}
+  .hero h1 span.o{color:var(--orange)}
+  .hero h1 span.g{color:var(--green)}
+  .hero p.lead{font-size:1.1rem;color:var(--grey);max-width:640px;margin:18px 0 28px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:18px;margin-top:46px;flex-wrap:wrap}
+  .hero-stats div{
+    background:var(--white);padding:14px 20px;border-radius:12px;border-left:4px solid var(--orange);
+    box-shadow:var(--shadow);min-width:130px;
+  }
+  .hero-stats div:nth-child(even){border-left-color:var(--green)}
+  .hero-stats strong{display:block;font-family:Georgia,serif;font-size:1.6rem;color:var(--ink)}
+  .hero-stats span{color:var(--grey);font-size:.85rem}
+  .hero-mark{display:flex;justify-content:center;align-items:center}
+  .hero-mark svg{width:100%;max-width:340px;height:auto;filter:drop-shadow(0 14px 30px rgba(0,0,0,.18))}
+
+  /* ===== SECTIONS ===== */
+  section{padding:70px 0}
+  section.alt{background:var(--light)}
+  section.dark{background:var(--black);color:#e8e8e8}
+  section.dark h2,section.dark h3,section.dark h4{color:var(--white)}
+  section.dark h2::after{background:linear-gradient(90deg,var(--orange) 50%,var(--green) 50%)}
+  .section-intro{max-width:780px;color:var(--grey);margin-bottom:36px}
+  section.dark .section-intro{color:#bdbdbd}
+
+  /* ===== STRIP (Marquee-style band) ===== */
+  .strip{background:var(--orange);color:var(--white);padding:14px 0;font-weight:600;text-align:center;letter-spacing:.5px}
+  .strip span{margin:0 18px}
+  .strip .dot{color:var(--white);opacity:.8}
+
+  /* ===== ABOUT ===== */
+  .vmv{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+  @media(max-width:880px){.vmv{grid-template-columns:1fr}}
+  .vmv .card{
+    background:var(--white);padding:28px;border-radius:var(--radius);box-shadow:var(--shadow);
+    border-top:5px solid var(--orange);transition:.2s;
+  }
+  .vmv .card:nth-child(2){border-top-color:var(--green)}
+  .vmv .card:nth-child(3){border-top-color:var(--ink)}
+  .vmv .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-strong)}
+  .vmv .card .ico{
+    width:48px;height:48px;border-radius:10px;background:var(--orange-soft);
+    display:flex;align-items:center;justify-content:center;margin-bottom:12px;
+    color:var(--orange);font-family:Georgia,serif;font-weight:800;font-size:1.3rem;
+  }
+  .vmv .card:nth-child(2) .ico{background:var(--green-soft);color:var(--green)}
+  .vmv .card:nth-child(3) .ico{background:#f0f0f0;color:var(--ink)}
+  .core-values{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+  @media(max-width:880px){.core-values{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.core-values{grid-template-columns:1fr}}
+  .core-values .v{
+    background:var(--white);padding:18px;border-radius:10px;box-shadow:var(--shadow);
+    border-left:4px solid var(--green);
+  }
+  .core-values .v:nth-child(odd){border-left-color:var(--orange)}
+  .core-values .v strong{display:block;color:var(--ink);font-family:Georgia,serif;font-size:1.05rem;margin-bottom:4px}
+  .core-values .v span{color:var(--grey);font-size:.9rem}
+
+  /* ===== SERVICES (with DELIVERABLES) ===== */
+  .services{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media(max-width:880px){.services{grid-template-columns:1fr}}
+  .service-card{
+    background:var(--white);border-radius:var(--radius);padding:28px;
+    box-shadow:var(--shadow);position:relative;overflow:hidden;transition:.25s;
+    border-top:5px solid var(--orange);
+  }
+  .service-card:nth-child(even){border-top-color:var(--green)}
+  .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-strong)}
+  .service-card .num{
+    position:absolute;right:-10px;top:-10px;font-family:Georgia,serif;
+    font-size:6rem;font-weight:800;color:rgba(232,93,20,.08);line-height:1;
+  }
+  .service-card:nth-child(even) .num{color:rgba(26,177,72,.08)}
+  .service-card .tag{
+    display:inline-block;padding:4px 11px;border-radius:20px;
+    background:var(--orange-soft);color:var(--orange);
+    font-size:.72rem;text-transform:uppercase;letter-spacing:.6px;font-weight:700;margin-bottom:10px;
+  }
+  .service-card:nth-child(even) .tag{background:var(--green-soft);color:var(--green)}
+  .service-card.flagship{border-top-width:5px;background:linear-gradient(180deg,#fffaf5 0%,var(--white) 80%)}
+  .service-card.flagship .tag{background:var(--orange);color:var(--white)}
+  .service-card h3{margin-top:0}
+  .service-card p.what{color:var(--grey);font-size:.94rem;margin-bottom:14px}
+  .deliverables{
+    background:var(--light);border-radius:10px;padding:14px 18px;border-left:3px solid var(--orange);
+  }
+  .service-card:nth-child(even) .deliverables{border-left-color:var(--green)}
+  .deliverables strong{display:block;font-size:.78rem;letter-spacing:.6px;text-transform:uppercase;color:var(--ink);margin-bottom:6px}
+  .deliverables ul{margin:0;padding-left:18px}
+  .deliverables li{margin:3px 0;font-size:.92rem;color:var(--ink)}
+  .service-card .price-line{margin-top:14px;font-size:.85rem;color:var(--grey);font-style:italic}
+
+  /* ===== AUDIENCES ===== */
+  .audience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+  @media(max-width:880px){.audience-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.audience-grid{grid-template-columns:1fr}}
+  .aud{
+    background:var(--white);padding:22px;border-radius:12px;text-align:center;
+    box-shadow:var(--shadow);transition:.2s;border-bottom:4px solid var(--orange);
+  }
+  .aud:nth-child(even){border-bottom-color:var(--green)}
+  .aud:hover{transform:translateY(-3px)}
+  .aud .ico{
+    width:56px;height:56px;margin:0 auto 12px;border-radius:50%;
+    background:var(--orange-soft);color:var(--orange);
+    display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:800;font-size:1.4rem;
+  }
+  .aud:nth-child(even) .ico{background:var(--green-soft);color:var(--green)}
+  .aud strong{display:block;color:var(--ink);font-family:Georgia,serif;font-size:1rem;margin-bottom:4px}
+  .aud span{font-size:.85rem;color:var(--grey)}
+
+  /* ===== TOOLS ===== */
+  .tools{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+  .tool{
+    background:var(--white);padding:24px 28px;border-radius:12px;
+    box-shadow:var(--shadow);text-align:center;min-width:200px;flex:1;max-width:280px;
+    border-bottom:4px solid var(--orange);transition:.2s;
+  }
+  .tool:nth-child(2){border-bottom-color:var(--green)}
+  .tool:nth-child(3){border-bottom-color:var(--ink)}
+  .tool:hover{transform:translateY(-3px)}
+  .tool .icon{
+    width:54px;height:54px;border-radius:12px;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 10px;font-family:Georgia,serif;font-weight:800;font-size:1.2rem;
+  }
+  .tool:nth-child(1) .icon{background:var(--orange-soft);color:var(--orange)}
+  .tool:nth-child(2) .icon{background:var(--green-soft);color:var(--green)}
+  .tool:nth-child(3) .icon{background:#f0f0f0;color:var(--ink)}
+  .tool .name{font-family:Georgia,serif;color:var(--ink);font-size:1.15rem;margin:6px 0 4px;font-weight:700}
+  .tool .role{font-size:.85rem;color:var(--grey)}
+
+  /* ===== FORMS ===== */
+  .form-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:0}
+  .tab-btn{
+    background:var(--white);border:1px solid var(--line);color:var(--ink);
+    padding:11px 18px;border-radius:8px 8px 0 0;cursor:pointer;font-weight:600;
+    transition:.2s;font-size:.92rem;border-bottom:none;
+  }
+  .tab-btn.active{background:var(--orange);color:var(--white);border-color:var(--orange)}
+  .tab-btn:hover:not(.active){background:var(--orange-soft);color:var(--orange)}
+  .form-panel{
+    display:none;background:var(--white);padding:30px;border-radius:0 12px 12px 12px;
+    box-shadow:var(--shadow);border-top:4px solid var(--orange);
+  }
+  .form-panel.active{display:block}
+  .form-panel h3{margin-top:0;color:var(--ink)}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+  @media(max-width:700px){.form-grid{grid-template-columns:1fr}}
+  .field{display:flex;flex-direction:column}
+  .field.full{grid-column:1/-1}
+  .field label{font-weight:600;color:var(--ink);font-size:.9rem;margin-bottom:5px}
+  .field label .req{color:#c0392b}
+  .field input, .field select, .field textarea{
+    border:1px solid var(--line);border-radius:8px;padding:11px 13px;font-size:.95rem;
+    font-family:inherit;background:#fafbfc;transition:.15s;color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:none;border-color:var(--orange);background:var(--white);
+    box-shadow:0 0 0 3px rgba(232,93,20,.15);
+  }
+  .field textarea{min-height:90px;resize:vertical}
+  .checkbox-group{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:6px}
+  .checkbox-group label{font-weight:500;color:var(--ink);font-size:.92rem;display:flex;align-items:center;gap:6px}
+  .checkbox-group input[type=checkbox]{accent-color:var(--green)}
+  .form-actions{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .form-note{font-size:.82rem;color:var(--grey);margin-top:10px}
+
+  /* ===== BOOKING ===== */
+  .booking{
+    background:linear-gradient(135deg,var(--green) 0%,var(--green-2) 100%);
+    color:var(--white);border-radius:var(--radius);padding:40px;
+    box-shadow:var(--shadow-strong);position:relative;overflow:hidden;
+  }
+  .booking::before{
+    content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;
+    background:rgba(255,255,255,.1);border-radius:50%;
+  }
+  .booking::after{
+    content:"";position:absolute;left:-80px;bottom:-80px;width:280px;height:280px;
+    background:rgba(232,93,20,.18);border-radius:50%;
+  }
+  .booking h3{color:var(--white);font-size:1.6rem;margin-bottom:8px;position:relative;z-index:1}
+  .booking p.tag-line{color:#e8fff0;font-size:1.05rem;margin-bottom:24px;position:relative;z-index:1}
+  .booking .free-badge{
+    display:inline-block;background:var(--orange);color:var(--white);
+    padding:6px 14px;border-radius:50px;font-size:.78rem;font-weight:700;
+    text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;position:relative;z-index:1;
+  }
+  .booking form{position:relative;z-index:1}
+  .booking .field input,.booking .field select,.booking .field textarea{
+    border:none;background:rgba(255,255,255,.95);
+  }
+  .booking .field input:focus,.booking .field select:focus,.booking .field textarea:focus{
+    box-shadow:0 0 0 3px rgba(232,93,20,.4);
+  }
+  .booking .field label{color:#f4ffef}
+  .booking .btn{background:var(--orange);color:var(--white);border:none}
+  .booking .btn:hover{background:var(--orange-2)}
+
+  /* ===== CONTACT ===== */
+  .contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:30px}
+  @media(max-width:880px){.contact-grid{grid-template-columns:1fr}}
+  .contact-box{
+    background:var(--white);padding:30px;border-radius:var(--radius);
+    box-shadow:var(--shadow);border-top:4px solid var(--orange);
+  }
+  .contact-box.green{border-top-color:var(--green)}
+  .contact-box .row{display:flex;align-items:flex-start;gap:14px;margin:14px 0}
+  .contact-box .row .ico{
+    width:44px;height:44px;border-radius:10px;background:var(--orange-soft);color:var(--orange);
+    display:flex;align-items:center;justify-content:center;font-weight:800;font-family:Georgia,serif;flex-shrink:0;
+  }
+  .contact-box .row:nth-child(even) .ico{background:var(--green-soft);color:var(--green)}
+  .contact-box .row strong{display:block;color:var(--ink);margin-bottom:2px}
+  .contact-box .row a{color:var(--ink)}
+  .socials{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .socials a{
+    background:var(--ink);color:var(--white);padding:8px 14px;border-radius:8px;
+    font-size:.82rem;font-weight:600;display:inline-flex;align-items:center;gap:6px;
+  }
+  .socials a:hover{background:var(--orange);color:var(--white)}
+  .socials a.yt:hover{background:#ff0000}
+  .socials a.tt:hover{background:#000}
+  .socials a.fb:hover{background:#1877f2}
+  .socials a.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+  .socials a.bl:hover{background:#ff8000}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--black);color:#cfcfcf;padding:50px 0 18px;margin-top:0}
+  footer .grid-3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+  @media(max-width:880px){footer .grid-3{grid-template-columns:1fr}}
+  footer h4{color:var(--white);font-family:Georgia,serif;margin-bottom:12px;font-size:1.05rem;border-bottom:2px solid var(--orange);padding-bottom:6px;display:inline-block}
+  footer ul{list-style:none;padding:0;margin:0}
+  footer li{margin:6px 0;font-size:.92rem}
+  footer a{color:#cfcfcf}
+  footer a:hover{color:var(--orange-2)}
+  .copyright{text-align:center;border-top:1px solid #2a2a2a;margin-top:32px;padding-top:14px;font-size:.85rem;color:#888}
+  .copyright .gradient{background:linear-gradient(90deg,var(--orange),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+
+  /* ===== TOAST ===== */
+  .toast{
+    position:fixed;bottom:24px;left:50%;transform:translateX(-50%);
+    background:var(--ink);color:var(--white);padding:14px 22px;border-radius:10px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;
+    z-index:99;border-left:4px solid var(--green);max-width:90%;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(-6px)}
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .wa-float{
+    position:fixed;bottom:22px;right:22px;background:#25D366;color:#fff;
+    width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-weight:800;text-decoration:none;font-size:1.6rem;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:60;
+  }
+  .wa-float:hover{transform:scale(1.06);color:#fff}
+</style>
+</head>
+<body>
+
+<!-- ============ LOGO SVG REUSABLE ============ -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <defs>
+    <symbol id="cps-mark" viewBox="0 0 200 220">
+      <!-- C - orange leaf top right -->
+      <path d="M120 8 Q190 60 175 100 Q160 130 120 130 Q90 130 90 100 Q90 50 120 8 Z" fill="#E85D14" stroke="#b94910" stroke-width="2"/>
+      <text x="125" y="92" font-family="Georgia,serif" font-size="60" font-weight="700" fill="#fff" text-anchor="middle">C</text>
+      <!-- P - green leaf left -->
+      <path d="M22 80 Q92 70 95 110 Q92 150 22 145 Q5 130 5 115 Q5 92 22 80 Z" fill="#1AB148" stroke="#0e7c2f" stroke-width="2"/>
+      <text x="55" y="128" font-family="Georgia,serif" font-size="48" font-weight="700" fill="#fff" text-anchor="middle">P</text>
+      <!-- S - green leaf bottom right -->
+      <path d="M115 145 Q170 142 168 178 Q165 210 130 212 Q102 210 100 185 Q98 158 115 145 Z" fill="#1AB148" stroke="#0e7c2f" stroke-width="2"/>
+      <text x="135" y="195" font-family="Georgia,serif" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">S</text>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="container nav" id="navWrap">
+    <a href="#home" class="cps-logo" style="text-decoration:none">
+      <svg><use href="#cps-mark"/></svg>
+      <div class="word">
+        <span class="top">CONSULTSPLATFORM</span>
+        <span class="sub">— Professional Services —</span>
+      </div>
+    </a>
+    <button class="menu-toggle" onclick="document.getElementById('navWrap').classList.toggle('open')">&#9776;</button>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#audiences">Who We Serve</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#forms">Onboarding</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#book" class="nav-cta">Book Free 15-Min</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <h1>Trusted <span class="o">Accounting</span>, <span class="g">Tax</span> &amp; Audit<br/>for Growing Businesses</h1>
+        <p class="lead">
+          <strong>Consults Platform Professional Services (CPS)</strong> is a Nigerian-based
+          accounting, tax and audit firm based in <strong>Abuja</strong>. We help SMEs, schools,
+          NGOs and corporates keep clean books, file taxes accurately, and meet every statutory
+          deadline &mdash; powered by QuickBooks, Excel and Google Sheets.
+        </p>
+        <div class="hero-cta">
+          <a href="#book" class="btn">Book Free 15-Min Consultation</a>
+          <a href="#forms" class="btn btn-green">Start Onboarding</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7</strong><span>Service Lines</span></div>
+          <div><strong>3</strong><span>Core Tools</span></div>
+          <div><strong>50+</strong><span>Clients Served</span></div>
+          <div><strong>Abuja</strong><span>Head Office</span></div>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <svg><use href="#cps-mark"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STRIP ============ -->
+<div class="strip">
+  <span>BOOKKEEPING</span><span class="dot">&#9679;</span>
+  <span>TAX COMPLIANCE</span><span class="dot">&#9679;</span>
+  <span>AUDIT</span><span class="dot">&#9679;</span>
+  <span>EXCEL TEMPLATES</span><span class="dot">&#9679;</span>
+  <span>ADVISORY</span>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="alt">
+  <div class="container">
+    <h2>About CPS</h2>
+    <p style="max-width:880px;color:var(--grey)">
+      Consults Platform Professional Services is an Accounting, Financial Services and Auditing
+      firm based in Abuja, Nigeria. Our core business areas include accounting, tax, audit,
+      accounting software implementation, payroll management, business plan &amp; budgeting,
+      HR support, training and development of customised Excel templates. We support clients
+      across all sectors &mdash; from informal businesses and SMEs to limited liability companies,
+      NGOs and trust foundations.
+    </p>
+
+    <div class="vmv">
+      <div class="card">
+        <div class="ico">V</div>
+        <h3>Vision</h3>
+        <p>To be among the first-choice providers of business solutions in Nigeria.</p>
+      </div>
+      <div class="card">
+        <div class="ico">M</div>
+        <h3>Mission</h3>
+        <p>To provide affordable, reliable and simplified everyday bookkeeping, accounting, tax and business advisory solutions to clients across all industries and sizes.</p>
+      </div>
+      <div class="card">
+        <div class="ico">C</div>
+        <h3>Core Values</h3>
+        <p>Timely &middot; Simplified &middot; Reliable &middot; Affordable &mdash; while upholding the highest professional and ethical standards.</p>
+      </div>
+    </div>
+
+    <div class="core-values">
+      <div class="v"><strong>Timely</strong><span>Time is money. Our delivery and response are prompt &mdash; always.</span></div>
+      <div class="v"><strong>Simplified</strong><span>We translate accounting into a language non-accountants understand.</span></div>
+      <div class="v"><strong>Reliable</strong><span>Count on us &mdash; consistent, accurate, and audit-ready.</span></div>
+      <div class="v"><strong>Affordable</strong><span>Customised solutions priced to fit your business size and stage.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES (with DELIVERABLES, no SOPs) ============ -->
+<section id="services">
+  <div class="container">
+    <h2>Our Services &amp; What You Get</h2>
+    <p class="section-intro">
+      Seven structured service lines. Each card shows <strong>what we do</strong> and the
+      <strong>tangible deliverables</strong> you receive. <strong>Monthly Bookkeeping</strong>
+      and <strong>Bookkeeping + Tax Compliance</strong> are our flagship monthly retainers.
+    </p>
+
+    <div class="services">
+
+      <!-- Service 1 -->
+      <div class="service-card flagship">
+        <div class="num">01</div>
+        <span class="tag">Flagship Monthly</span>
+        <h3>Monthly Bookkeeping Services</h3>
+        <p class="what">We post all transactions, reconcile your bank, run AR/AP and produce a clean monthly management account &mdash; on QuickBooks, Excel or Google Sheets.</p>
+        <div class="deliverables">
+          <strong>Monthly Deliverables</strong>
+          <ul>
+            <li>Monthly Management Account (P&amp;L, Balance Sheet, Cash Flow)</li>
+            <li>Bank Reconciliation Statements (all accounts)</li>
+            <li>AR &amp; AP aging reports</li>
+            <li>Trial Balance &amp; General Ledger</li>
+            <li>KPI dashboard &amp; brief commentary</li>
+          </ul>
+        </div>
+        <p class="price-line">Turnaround: management account by the 10th of the following month.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card flagship">
+        <div class="num">02</div>
+        <span class="tag">Flagship Monthly</span>
+        <h3>Bookkeeping + Tax Compliance</h3>
+        <p class="what">Everything in Service 01, plus monthly VAT, WHT, PAYE, Pension, NHF, NSITF and ITF computations, filings and remittance support.</p>
+        <div class="deliverables">
+          <strong>Monthly Deliverables</strong>
+          <ul>
+            <li>All bookkeeping deliverables in Service 01</li>
+            <li>VAT, WHT, PAYE schedules &amp; computations</li>
+            <li>Pension / NHF / NSITF schedules</li>
+            <li>FIRS / State IRS / PFA filing receipts</li>
+            <li>One-page Compliance Status Report</li>
+          </ul>
+        </div>
+        <p class="price-line">Filings completed before each statutory deadline.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card">
+        <div class="num">03</div>
+        <span class="tag">Annual</span>
+        <h3>Annual Audited Accounts (Statutory Audit)</h3>
+        <p class="what">Independent statutory audit in line with International Standards on Auditing (ISA) and IFRS / IFRS for SMEs reporting framework.</p>
+        <div class="deliverables">
+          <strong>What You Get</strong>
+          <ul>
+            <li>Signed Audited Financial Statements (PDF + bound copies)</li>
+            <li>Independent Auditor&rsquo;s Report</li>
+            <li>Management Letter (control findings &amp; recommendations)</li>
+            <li>Tax computation schedule</li>
+            <li>Filing-ready pack for CAC &amp; FIRS</li>
+          </ul>
+        </div>
+        <p class="price-line">Typical turnaround: 4&ndash;8 weeks from receipt of complete records.</p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card">
+        <div class="num">04</div>
+        <span class="tag">Periodic</span>
+        <h3>Inventory Management &amp; Stock Count</h3>
+        <p class="what">Independent stock count attendance, variance analysis, stock card setup and inventory control system implementation.</p>
+        <div class="deliverables">
+          <strong>What You Get</strong>
+          <ul>
+            <li>Stock Count Report with quantities &amp; values</li>
+            <li>Variance analysis (book vs. physical)</li>
+            <li>Slow-moving / obsolete stock log</li>
+            <li>Stock card templates (digital or printed)</li>
+            <li>GRN &amp; Materials Issue Voucher templates</li>
+          </ul>
+        </div>
+        <p class="price-line">Suitable for monthly, quarterly or year-end exercises.</p>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card">
+        <div class="num">05</div>
+        <span class="tag">Annual</span>
+        <h3>Annual Tax Compliance</h3>
+        <p class="what">Companies Income Tax (CIT), Tertiary Education Tax, NITDA Levy, Personal Income Tax, PAYE annual returns and CAC annual returns.</p>
+        <div class="deliverables">
+          <strong>What You Get</strong>
+          <ul>
+            <li>Annual tax computation pack</li>
+            <li>Filed CIT / TET / NITDA acknowledgements</li>
+            <li>PAYE Form H1 / Personal Income Tax filings</li>
+            <li>Tax Clearance Certificate (TCC) facilitation</li>
+            <li>CAC Annual Return acknowledgement</li>
+          </ul>
+        </div>
+        <p class="price-line">CIT due within 6 months of accounting year-end.</p>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card">
+        <div class="num">06</div>
+        <span class="tag">Retainer</span>
+        <h3>Monthly Retainer &mdash; Accounts &amp; Finance Advisor</h3>
+        <p class="what">Outsourced Finance Advisor / fractional CFO. We sit in your finance corner &mdash; reviewing accounts, forecasting cash, advising the board.</p>
+        <div class="deliverables">
+          <strong>What You Get</strong>
+          <ul>
+            <li>Monthly Advisory Note on results</li>
+            <li>13-week rolling cash-flow forecast</li>
+            <li>Quarterly Budget vs. Actual report</li>
+            <li>Internal control / risk recommendations log</li>
+            <li>Monthly steering meeting (1&ndash;2 hours)</li>
+          </ul>
+        </div>
+        <p class="price-line">Right-sized for SMEs that don&rsquo;t need a full-time CFO.</p>
+      </div>
+
+      <!-- Service 7 (full-width) -->
+      <div class="service-card" style="grid-column:1/-1;background:linear-gradient(135deg,#fff7f0 0%,#f0fff5 100%)">
+        <div class="num">07</div>
+        <span class="tag" style="background:linear-gradient(90deg,var(--orange),var(--green));color:var(--white)">Custom Build</span>
+        <h3>Customised Excel &amp; Google Sheet Templates</h3>
+        <p class="what">Bespoke spreadsheet tools for your business &mdash; bakeries, schools, NGOs, retail, payroll, audit trackers, financial statements and dashboards. Built with formulas, dynamic arrays and (where needed) VBA / Apps Script automation.</p>
+        <div class="deliverables">
+          <strong>What You Get</strong>
+          <ul>
+            <li>Fully built Excel (.xlsx/.xlsm) or Google Sheet template</li>
+            <li>Clean dashboards with KPIs, charts and slicers</li>
+            <li>Validation rules &amp; reconciliation worksheets</li>
+            <li>VBA macros / Apps Script automations (when scoped)</li>
+            <li>User manual &amp; recorded walk-through video</li>
+            <li>30 days free post-delivery support</li>
+          </ul>
+        </div>
+        <p class="price-line">Past builds: bakery records, school payroll, audit tracker, IFRS for SMEs financial statements, church accounting, and more.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ AUDIENCES ============ -->
+<section id="audiences" class="alt">
+  <div class="container">
+    <h2>Who We Serve</h2>
+    <p class="section-intro">From informal-sector entrepreneurs to fully regulated companies, we tailor our work to fit you.</p>
+    <div class="audience-grid">
+      <div class="aud"><div class="ico">IS</div><strong>Informal Sector</strong><span>Sole traders, traders, artisans</span></div>
+      <div class="aud"><div class="ico">BE</div><strong>Business Enterprises</strong><span>Registered BNs, partnerships</span></div>
+      <div class="aud"><div class="ico">LL</div><strong>Limited Liability Companies</strong><span>SMEs, mid-size, corporates</span></div>
+      <div class="aud"><div class="ico">NG</div><strong>NGOs &amp; Foundations</strong><span>Trusts, donor-funded entities</span></div>
+      <div class="aud"><div class="ico">SC</div><strong>Schools &amp; Churches</strong><span>Faith-based and education</span></div>
+      <div class="aud"><div class="ico">OB</div><strong>Online Businesses &amp; Shops</strong><span>E-commerce, freelancers, creators</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLS ============ -->
+<section id="tools">
+  <div class="container text-center">
+    <h2 style="display:inline-block">Tools We Deploy</h2>
+    <p class="section-intro" style="margin-left:auto;margin-right:auto">
+      We standardise on three tools. We are equally comfortable plugging into your existing
+      software (Sage, Xero, Zoho, Odoo, SAP &mdash; you name it).
+    </p>
+    <div class="tools">
+      <div class="tool"><div class="icon">QB</div><div class="name">QuickBooks</div><div class="role">Cloud accounting for growing SMEs &mdash; multi-user, bank feeds, reporting.</div></div>
+      <div class="tool"><div class="icon">XL</div><div class="name">Microsoft Excel</div><div class="role">Custom templates with advanced formulas and VBA automation.</div></div>
+      <div class="tool"><div class="icon">GS</div><div class="name">Google Sheets</div><div class="role">Real-time collaboration with Apps Script automations and dashboards.</div></div>
+    </div>
+    <p style="margin-top:30px;color:var(--grey);font-style:italic">
+      Already using something else? We will plug into <strong>your existing accounting software</strong>.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FORMS ============ -->
+<section id="forms" class="alt">
+  <div class="container">
+    <h2>Client Onboarding Forms</h2>
+    <p class="section-intro">
+      Pick the form that matches the service you want. Click <strong>Submit</strong> and your
+      email app opens with everything pre-filled and addressed to
+      <a href="mailto:admin@consultsplatform.com">admin@consultsplatform.com</a>.
+      Just press <em>Send</em>.
+    </p>
+
+    <div class="form-tabs">
+      <button class="tab-btn active" data-tab="general">General Onboarding</button>
+      <button class="tab-btn" data-tab="bookkeeping">Monthly Bookkeeping</button>
+      <button class="tab-btn" data-tab="tax">Tax Compliance</button>
+      <button class="tab-btn" data-tab="audit">Audit / Annual Accounts</button>
+      <button class="tab-btn" data-tab="template">Excel/Sheet Template</button>
+    </div>
+
+    <!-- GENERAL -->
+    <div class="form-panel active" id="panel-general">
+      <h3>General Client Onboarding</h3>
+      <p style="color:var(--grey);margin-top:0">A starter form for any prospective client. Tell us about your business and what you need.</p>
+      <form onsubmit="submitForm(event,'general')">
+        <div class="form-grid">
+          <div class="field"><label>Business / Company Name <span class="req">*</span></label><input required name="Business Name"/></div>
+          <div class="field"><label>Contact Person Name <span class="req">*</span></label><input required name="Contact Person"/></div>
+          <div class="field"><label>Email Address <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone / WhatsApp <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>Industry / Sector</label><input name="Industry" placeholder="e.g., Retail, School, NGO"/></div>
+          <div class="field"><label>Year Business Started</label><input name="Year Started"/></div>
+          <div class="field"><label>Number of Staff</label><input type="number" name="Staff Count"/></div>
+          <div class="field"><label>Average Monthly Revenue (NGN)</label><input name="Monthly Revenue"/></div>
+          <div class="field full"><label>Business Address (City / State)</label><input name="Address"/></div>
+          <div class="field full">
+            <label>Services You Are Interested In <span class="req">*</span></label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="Service" value="Monthly Bookkeeping"/> Monthly Bookkeeping</label>
+              <label><input type="checkbox" name="Service" value="Bookkeeping + Tax Compliance"/> Bookkeeping + Tax Compliance</label>
+              <label><input type="checkbox" name="Service" value="Annual Audit"/> Annual Audit</label>
+              <label><input type="checkbox" name="Service" value="Inventory / Stock Count"/> Inventory / Stock Count</label>
+              <label><input type="checkbox" name="Service" value="Annual Tax Compliance"/> Annual Tax Compliance</label>
+              <label><input type="checkbox" name="Service" value="Monthly Retainer Advisory"/> Monthly Retainer Advisory</label>
+              <label><input type="checkbox" name="Service" value="Custom Excel/Google Sheet"/> Custom Excel/Google Sheet</label>
+            </div>
+          </div>
+          <div class="field"><label>Current Accounting Software</label>
+            <select name="Current Software">
+              <option value="">-- Select --</option>
+              <option>None / Manual</option><option>QuickBooks</option><option>Excel</option><option>Google Sheets</option>
+              <option>Sage</option><option>Xero</option><option>Zoho Books</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>How Did You Hear About Us?</label>
+            <select name="Referral Source">
+              <option value="">-- Select --</option>
+              <option>YouTube</option><option>TikTok</option><option>Facebook</option><option>Instagram</option>
+              <option>Blog</option><option>Friend / Referral</option><option>Google Search</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field full"><label>Tell us briefly about your business and what you need help with</label><textarea name="Brief"></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit via Email</button>
+          <button class="btn btn-dark" type="reset">Reset</button>
+        </div>
+        <p class="form-note">Submitting opens your email app addressed to admin@consultsplatform.com (CC: theconsultsplatformsolutions@outlook.com).</p>
+      </form>
+    </div>
+
+    <!-- BOOKKEEPING -->
+    <div class="form-panel" id="panel-bookkeeping">
+      <h3>Monthly Bookkeeping Onboarding</h3>
+      <p style="color:var(--grey);margin-top:0">Help us understand your transaction volume and accounting setup so we can quote and start work quickly.</p>
+      <form onsubmit="submitForm(event,'bookkeeping')">
+        <div class="form-grid">
+          <div class="field"><label>Business Name <span class="req">*</span></label><input required name="Business Name"/></div>
+          <div class="field"><label>Contact Person <span class="req">*</span></label><input required name="Contact Person"/></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>Number of Bank Accounts</label><input type="number" name="Bank Accounts"/></div>
+          <div class="field"><label>Avg. Monthly Transactions</label>
+            <select name="Transaction Volume">
+              <option value="">-- Select --</option>
+              <option>Less than 50</option><option>50 - 200</option><option>201 - 500</option>
+              <option>501 - 1,000</option><option>Above 1,000</option>
+            </select>
+          </div>
+          <div class="field"><label>Number of POS / Online Wallets</label><input type="number" name="POS Wallets"/></div>
+          <div class="field"><label>Inventory-based Business?</label>
+            <select name="Inventory Based"><option>No</option><option>Yes</option></select>
+          </div>
+          <div class="field"><label>Number of Staff (for payroll)</label><input type="number" name="Staff Count"/></div>
+          <div class="field"><label>Preferred Tool</label>
+            <select name="Preferred Tool">
+              <option>QuickBooks</option><option>Excel</option><option>Google Sheets</option><option>Use existing software</option>
+            </select>
+          </div>
+          <div class="field full"><label>Existing Accounting Software (if any)</label><input name="Existing Software"/></div>
+          <div class="field full"><label>How are records currently kept?</label><textarea name="Current Record Keeping"></textarea></div>
+          <div class="field full"><label>Specific Reports You Need Monthly</label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="Reports Needed" value="P&L"/> Profit &amp; Loss</label>
+              <label><input type="checkbox" name="Reports Needed" value="Balance Sheet"/> Balance Sheet</label>
+              <label><input type="checkbox" name="Reports Needed" value="Cash Flow"/> Cash Flow</label>
+              <label><input type="checkbox" name="Reports Needed" value="AR/AP Aging"/> AR/AP Aging</label>
+              <label><input type="checkbox" name="Reports Needed" value="Bank Reconciliation"/> Bank Reconciliation</label>
+              <label><input type="checkbox" name="Reports Needed" value="KPI Dashboard"/> KPI Dashboard</label>
+            </div>
+          </div>
+          <div class="field"><label>Desired Start Month</label><input type="month" name="Start Month"/></div>
+          <div class="field"><label>Backlog months to clean up?</label>
+            <select name="Backlog">
+              <option>No backlog</option><option>1 - 3 months</option><option>4 - 6 months</option>
+              <option>7 - 12 months</option><option>Above 12 months</option>
+            </select>
+          </div>
+          <div class="field full"><label>Additional Notes</label><textarea name="Notes"></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit via Email</button>
+          <button class="btn btn-dark" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- TAX -->
+    <div class="form-panel" id="panel-tax">
+      <h3>Tax Compliance Onboarding (VAT, WHT, PAYE &amp; more)</h3>
+      <p style="color:var(--grey);margin-top:0">For monthly tax compliance &mdash; please share your registration details.</p>
+      <form onsubmit="submitForm(event,'tax')">
+        <div class="form-grid">
+          <div class="field"><label>Registered Business Name <span class="req">*</span></label><input required name="Business Name"/></div>
+          <div class="field"><label>Contact Person <span class="req">*</span></label><input required name="Contact Person"/></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>Tax Identification Number (TIN)</label><input name="TIN"/></div>
+          <div class="field"><label>RC / BN Number</label><input name="RC/BN"/></div>
+          <div class="field"><label>State of Operation (for State IRS)</label><input name="State"/></div>
+          <div class="field"><label>VAT Registered?</label>
+            <select name="VAT Registered"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+          <div class="field full"><label>Statutory Filings Required <span class="req">*</span></label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="Filings" value="VAT"/> VAT</label>
+              <label><input type="checkbox" name="Filings" value="WHT-Companies"/> WHT (Companies)</label>
+              <label><input type="checkbox" name="Filings" value="WHT-Individuals"/> WHT (Individuals)</label>
+              <label><input type="checkbox" name="Filings" value="PAYE"/> PAYE</label>
+              <label><input type="checkbox" name="Filings" value="Pension"/> Pension</label>
+              <label><input type="checkbox" name="Filings" value="NHF"/> NHF</label>
+              <label><input type="checkbox" name="Filings" value="NSITF"/> NSITF</label>
+              <label><input type="checkbox" name="Filings" value="ITF"/> ITF</label>
+            </div>
+          </div>
+          <div class="field"><label>Number of Employees on Payroll</label><input type="number" name="Employee Count"/></div>
+          <div class="field"><label>Average Monthly Payroll (NGN)</label><input name="Monthly Payroll"/></div>
+          <div class="field"><label>TaxPro Max Account Active?</label>
+            <select name="TaxPro Max"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+          <div class="field"><label>State IRS Portal Login Active?</label>
+            <select name="State IRS"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+          <div class="field full"><label>Any outstanding / overdue filings? Briefly describe.</label><textarea name="Outstanding Filings"></textarea></div>
+          <div class="field full"><label>Additional Notes</label><textarea name="Notes"></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit via Email</button>
+          <button class="btn btn-dark" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- AUDIT -->
+    <div class="form-panel" id="panel-audit">
+      <h3>Audit / Annual Accounts Onboarding</h3>
+      <p style="color:var(--grey);margin-top:0">For statutory audits and annual financial-statement engagements.</p>
+      <form onsubmit="submitForm(event,'audit')">
+        <div class="form-grid">
+          <div class="field"><label>Registered Company Name <span class="req">*</span></label><input required name="Company Name"/></div>
+          <div class="field"><label>Contact Person <span class="req">*</span></label><input required name="Contact Person"/></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>RC Number</label><input name="RC"/></div>
+          <div class="field"><label>Accounting Year-End</label><input name="Year-End" placeholder="e.g., 31 December"/></div>
+          <div class="field"><label>Year(s) to be Audited</label><input name="Years"/></div>
+          <div class="field"><label>Reporting Framework</label>
+            <select name="Framework"><option>IFRS for SMEs</option><option>Full IFRS</option><option>Not sure</option></select>
+          </div>
+          <div class="field"><label>Was Prior Year Audited?</label>
+            <select name="Prior Year Audited"><option>Yes</option><option>No</option><option>First Audit</option></select>
+          </div>
+          <div class="field"><label>Name of Prior Auditor (if any)</label><input name="Prior Auditor"/></div>
+          <div class="field"><label>Annual Turnover (NGN)</label><input name="Turnover"/></div>
+          <div class="field"><label>Number of Bank Accounts</label><input type="number" name="Bank Accounts"/></div>
+          <div class="field"><label>Inventory Held at Year-End?</label>
+            <select name="Inventory"><option>Yes</option><option>No</option></select>
+          </div>
+          <div class="field"><label>Trial Balance Available?</label>
+            <select name="Trial Balance"><option>Yes</option><option>No</option><option>Partial</option></select>
+          </div>
+          <div class="field full"><label>Regulator (if regulated entity)</label><input name="Regulator" placeholder="e.g., PenCom, NAICOM, FRCN, NCC, CBN"/></div>
+          <div class="field full"><label>Special Reporting Requirements</label><textarea name="Special Requirements"></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit via Email</button>
+          <button class="btn btn-dark" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- TEMPLATE -->
+    <div class="form-panel" id="panel-template">
+      <h3>Custom Excel / Google Sheet Template Brief</h3>
+      <p style="color:var(--grey);margin-top:0">Tell us what you want built. We&rsquo;ll come back with scope, timeline and price.</p>
+      <form onsubmit="submitForm(event,'template')">
+        <div class="form-grid">
+          <div class="field"><label>Your Name <span class="req">*</span></label><input required name="Name"/></div>
+          <div class="field"><label>Business Name</label><input name="Business Name"/></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>Preferred Platform</label>
+            <select name="Platform"><option>Microsoft Excel</option><option>Google Sheets</option><option>Either &mdash; advise me</option></select>
+          </div>
+          <div class="field"><label>Industry</label><input name="Industry"/></div>
+          <div class="field full"><label>Type of Template Needed <span class="req">*</span></label>
+            <div class="checkbox-group">
+              <label><input type="checkbox" name="Template Type" value="Bookkeeping"/> Bookkeeping</label>
+              <label><input type="checkbox" name="Template Type" value="Payroll"/> Payroll</label>
+              <label><input type="checkbox" name="Template Type" value="Inventory / Stock"/> Inventory / Stock</label>
+              <label><input type="checkbox" name="Template Type" value="Sales & Receipts"/> Sales &amp; Receipts</label>
+              <label><input type="checkbox" name="Template Type" value="Financial Statements"/> Financial Statements</label>
+              <label><input type="checkbox" name="Template Type" value="Audit Tracker"/> Audit Tracker</label>
+              <label><input type="checkbox" name="Template Type" value="Budget / Forecast"/> Budget / Forecast</label>
+              <label><input type="checkbox" name="Template Type" value="Dashboard"/> Dashboard / Reporting</label>
+              <label><input type="checkbox" name="Template Type" value="Other"/> Other</label>
+            </div>
+          </div>
+          <div class="field"><label>VBA / Apps Script Automation Needed?</label>
+            <select name="Automation"><option>Yes</option><option>No</option><option>Not sure</option></select>
+          </div>
+          <div class="field"><label>Number of Users</label><input type="number" name="Users"/></div>
+          <div class="field full"><label>Briefly describe what the template should do (inputs, outputs, dashboards) <span class="req">*</span></label><textarea required name="Description"></textarea></div>
+          <div class="field full"><label>Sample / reference file you can share?</label><input name="Sample File"/></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit">Submit Brief via Email</button>
+          <button class="btn btn-dark" type="reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section id="book">
+  <div class="container">
+    <h2>Book a Free 15-Minute Consultation</h2>
+    <p class="section-intro">
+      Not sure which service fits? Pick a date and time and we&rsquo;ll jump on a quick call &mdash;
+      no charge, no obligation. We&rsquo;ll listen, share what we can, and tell you honestly if
+      we&rsquo;re the right fit.
+    </p>
+
+    <div class="booking">
+      <span class="free-badge">100% Free &middot; No Obligation</span>
+      <h3>Tell us when works for you</h3>
+      <p class="tag-line">Available Mon&ndash;Fri, 9am &ndash; 5pm WAT (Africa/Lagos). We confirm by email within 1 business hour.</p>
+      <form onsubmit="submitForm(event,'booking')">
+        <div class="form-grid">
+          <div class="field"><label>Your Name <span class="req">*</span></label><input required name="Name"/></div>
+          <div class="field"><label>Business Name</label><input name="Business Name"/></div>
+          <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+          <div class="field"><label>Phone / WhatsApp <span class="req">*</span></label><input required name="Phone"/></div>
+          <div class="field"><label>Preferred Date <span class="req">*</span></label><input required type="date" name="Preferred Date"/></div>
+          <div class="field"><label>Preferred Time (WAT) <span class="req">*</span></label>
+            <select required name="Preferred Time">
+              <option value="">-- Select --</option>
+              <option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option>
+              <option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option>
+            </select>
+          </div>
+          <div class="field"><label>Preferred Channel</label>
+            <select name="Channel"><option>Google Meet</option><option>Zoom</option><option>WhatsApp Call</option><option>Phone Call</option></select>
+          </div>
+          <div class="field"><label>Service of Interest</label>
+            <select name="Service Interest">
+              <option>Not sure yet</option>
+              <option>Monthly Bookkeeping</option><option>Bookkeeping + Tax Compliance</option>
+              <option>Annual Audit</option><option>Inventory / Stock Count</option>
+              <option>Annual Tax Compliance</option><option>Monthly Retainer Advisory</option>
+              <option>Custom Excel / Google Sheet</option>
+            </select>
+          </div>
+          <div class="field full"><label>What would you like to discuss?</label><textarea name="Discussion Topic" placeholder="A few sentences about your business and what you'd like help with..."></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit" style="background:var(--orange)">Request My Free Slot</button>
+        </div>
+        <p class="form-note" style="color:#f4ffef">We&rsquo;ll confirm availability and send a calendar invite. Sometimes our preferred slot may already be taken &mdash; we will propose the closest alternative.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="alt">
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <p class="section-intro">Reach us by email, follow our channels, or send us a quick inquiry.</p>
+
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h3 style="margin-top:0">Contact Information</h3>
+        <div class="row"><div class="ico">@</div>
+          <div><strong>Primary Email</strong><a href="mailto:admin@consultsplatform.com">admin@consultsplatform.com</a></div>
+        </div>
+        <div class="row"><div class="ico">@</div>
+          <div><strong>Secondary Email</strong><a href="mailto:theconsultsplatformsolutions@outlook.com">theconsultsplatformsolutions@outlook.com</a></div>
+        </div>
+        <div class="row"><div class="ico">&#9873;</div>
+          <div><strong>Office Address</strong>Abuja, Nigeria</div>
+        </div>
+        <div class="row"><div class="ico">B</div>
+          <div><strong>Our Blog</strong><a href="https://theaccountsolutions.blogspot.com/" target="_blank" rel="noopener">theaccountsolutions.blogspot.com</a></div>
+        </div>
+        <div class="row" style="display:block">
+          <strong style="display:block;margin-bottom:8px;color:var(--ink)">Follow &amp; Subscribe</strong>
+          <div class="socials">
+            <a class="yt" href="https://www.youtube.com/@theaccountsolutions886" target="_blank" rel="noopener">YouTube</a>
+            <a class="tt" href="https://www.tiktok.com/@thevillageaccountant" target="_blank" rel="noopener">TikTok</a>
+            <a class="fb" href="https://www.facebook.com/theaccountsolutions" target="_blank" rel="noopener">Facebook</a>
+            <a class="ig" href="https://www.instagram.com/the_accountsolutions/" target="_blank" rel="noopener">Instagram</a>
+            <a class="bl" href="https://theaccountsolutions.blogspot.com/" target="_blank" rel="noopener">Blog</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-box green">
+        <h3 style="margin-top:0">Quick Inquiry</h3>
+        <form onsubmit="submitForm(event,'inquiry')">
+          <div class="form-grid">
+            <div class="field"><label>Your Name <span class="req">*</span></label><input required name="Name"/></div>
+            <div class="field"><label>Email <span class="req">*</span></label><input required type="email" name="Email"/></div>
+            <div class="field full"><label>Subject</label><input name="Subject"/></div>
+            <div class="field full"><label>Message <span class="req">*</span></label><textarea required name="Message"></textarea></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-green" type="submit">Send Inquiry</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container grid-3">
+    <div>
+      <div class="cps-logo" style="margin-bottom:14px">
+        <svg style="height:54px"><use href="#cps-mark"/></svg>
+        <div class="word">
+          <span class="top" style="color:var(--orange-2)">CONSULTSPLATFORM</span>
+          <span class="sub" style="color:var(--green-2)">— Professional Services —</span>
+        </div>
+      </div>
+      <p style="color:#bdbdbd">Bookkeeping &middot; Tax &middot; Audit &middot; Templates. Helping SMEs, schools, NGOs and corporates stay compliant and grow. Based in Abuja, Nigeria.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#audiences">Who We Serve</a></li>
+        <li><a href="#forms">Onboarding Forms</a></li>
+        <li><a href="#book">Book Free 15-Min</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach Us</h4>
+      <ul>
+        <li><a href="mailto:admin@consultsplatform.com">admin@consultsplatform.com</a></li>
+        <li><a href="mailto:theconsultsplatformsolutions@outlook.com">theconsultsplatformsolutions@outlook.com</a></li>
+        <li>Abuja, Nigeria</li>
+        <li><a href="https://theaccountsolutions.blogspot.com/" target="_blank" rel="noopener">Blog</a></li>
+        <li><a href="https://www.youtube.com/@theaccountsolutions886" target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href="https://www.tiktok.com/@thevillageaccountant" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.facebook.com/theaccountsolutions" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/the_accountsolutions/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">
+    &copy; <span id="yr"></span> <span class="gradient">Consults Platform Professional Services</span>. All rights reserved. &nbsp;&middot;&nbsp; Abuja, Nigeria.
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/2349083649810" target="_blank" rel="noopener" title="Chat on WhatsApp">&#9742;</a>
+<div class="toast" id="toast">Email draft opened. Press Send to deliver.</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Tabs
+  document.querySelectorAll('.tab-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+      document.querySelectorAll('.form-panel').forEach(p=>p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  // Toast
+  function showToast(msg){
+    const t = document.getElementById('toast');
+    t.textContent = msg || 'Email draft opened. Press Send to deliver.';
+    t.classList.add('show');
+    setTimeout(()=>t.classList.remove('show'), 4500);
+  }
+
+  // Submit -> mailto
+  function submitForm(e, formType){
+    e.preventDefault();
+    const form = e.target;
+    const fd = new FormData(form);
+
+    const grouped = {};
+    fd.forEach((value,key)=>{
+      if(grouped[key] === undefined){ grouped[key] = value; }
+      else if(Array.isArray(grouped[key])){ grouped[key].push(value); }
+      else{ grouped[key] = [grouped[key], value]; }
+    });
+
+    const titleMap = {
+      general:    "[CPS Website] New General Onboarding Inquiry",
+      bookkeeping:"[CPS Website] New Monthly Bookkeeping Onboarding",
+      tax:        "[CPS Website] New Tax Compliance Onboarding",
+      audit:      "[CPS Website] New Audit / Annual Accounts Onboarding",
+      template:   "[CPS Website] New Excel/Google Sheet Template Brief",
+      booking:    "[CPS Website] Free 15-Minute Consultation Request",
+      inquiry:    "[CPS Website] Quick Inquiry"
+    };
+    const subject = titleMap[formType] || "[CPS Website] Submission";
+
+    let body = "Hello Consults Platform Professional Services Team,\n\n";
+    if(formType === 'booking'){
+      body += "I would like to book a FREE 15-minute consultation. My details are below:\n\n";
+    } else if(formType === 'inquiry'){
+      body += "Please see my inquiry below:\n\n";
+    } else {
+      body += "Please find my onboarding details below:\n\n";
+    }
+    body += "------------------------------------------------\n";
+    Object.entries(grouped).forEach(([k,v])=>{
+      const val = Array.isArray(v) ? v.join(', ') : v;
+      if(val && String(val).trim() !== ""){
+        body += k + ": " + val + "\n";
+      }
+    });
+    body += "------------------------------------------------\n\n";
+    body += "Sent from the CPS website on " + new Date().toLocaleString() + ".\n";
+    body += "Kind regards,\n";
+
+    const to = "admin@consultsplatform.com";
+    const cc = "theconsultsplatformsolutions@outlook.com";
+    const url = "mailto:" + to +
+                "?cc=" + encodeURIComponent(cc) +
+                "&subject=" + encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(body);
+
+    window.location.href = url;
+    showToast('Your email draft has opened. Click Send to deliver to admin@consultsplatform.com');
+  }
+
+  // Close mobile nav after click
+  document.querySelectorAll('nav a').forEach(a=>{
+    a.addEventListener('click', ()=>document.getElementById('navWrap').classList.remove('open'));
+  });
+</script>
+</body>
+</html>
